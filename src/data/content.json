@@ -1,20 +1,49 @@
 {
   "meta": {
     "designer": "Harish",
-    "role": "Senior UX Designer",
+    "role": "Senior Product Designer",
     "product": "MyHome",
     "company": "Chase",
     "draftNote": "Items marked DRAFT are placeholder copy. Replace them with verified text before external use."
   },
   "hero": {
-    "eyebrow": "Case study · Mortgage & home ownership",
-    "title": "I redesigned MyHome to make home ownership simple, fast and stress-free.",
-    "summary": "MyHome is a digital platform for affordable mortgages and easy payments. I led the UX for three key journeys. The result: $1M in projected annual savings and double-digit conversion growth.",
+    "eyebrow": "Chase MyHome",
+    "title": "Making a mortgage feel less like paperwork.",
+    "summary": "Chase is moving from a bank website to a FinTech-grade product. I led UX on three MyHome journeys: seeing savings, applying for a loan and tracking home equity. Each one was measured against a business goal.",
     "metrics": [
-      { "id": "savings", "value": 1, "prefix": "$", "suffix": "M", "label": "Projected annual savings", "source": "Savings Calculator" },
-      { "id": "conversion", "value": 22, "prefix": "+", "suffix": "%", "label": "Increase in conversion rate", "source": "Savings Calculator" },
-      { "id": "applications", "value": 16, "prefix": "+", "suffix": "%", "label": "Increase in mortgage applications", "source": "Apply" },
-      { "id": "visitors", "value": 1, "prefix": "", "suffix": "M+", "label": "Unique visitors per year", "source": "Apply", "draft": true }
+      {
+        "id": "savings",
+        "value": 1,
+        "prefix": "$",
+        "suffix": "M",
+        "label": "saved every year",
+        "source": "Savings Calculator"
+      },
+      {
+        "id": "conversion",
+        "value": 22,
+        "prefix": "+",
+        "suffix": "%",
+        "label": "conversion on the calculator",
+        "source": "Savings Calculator"
+      },
+      {
+        "id": "applications",
+        "value": 16,
+        "prefix": "+",
+        "suffix": "%",
+        "label": "more loan applications",
+        "source": "Apply"
+      },
+      {
+        "id": "visitors",
+        "value": 1,
+        "prefix": "",
+        "suffix": "M+",
+        "label": "unique visitors a year",
+        "source": "Apply",
+        "draft": true
+      }
     ]
   },
   "context": {
@@ -29,20 +58,38 @@
     ]
   },
   "process": [
-    { "step": "Discover", "text": "Explore the problem space and find the users' real pain points." },
-    { "step": "Define", "text": "Make design decisions from shared principles. Align the team." },
-    { "step": "Design & Test", "text": "Explore many solutions. Test concepts. Find refinement opportunities." },
-    { "step": "Deliver", "text": "Polish prototypes for hand-off. Support engineering and QA to launch." }
+    {
+      "step": "Discover",
+      "text": "Explore the problem space and find the users' real pain points."
+    },
+    {
+      "step": "Define",
+      "text": "Make design decisions from shared principles. Align the team."
+    },
+    {
+      "step": "Design & Test",
+      "text": "Explore many solutions. Test concepts. Find refinement opportunities."
+    },
+    {
+      "step": "Deliver",
+      "text": "Polish prototypes for hand-off. Support engineering and QA to launch."
+    }
   ],
   "projects": [
     {
       "id": "savings-calculator",
       "name": "Savings Calculator",
       "tagline": "Show homeowners what they save with additional payments.",
-      "headline": "$1M projected annual savings and +22% conversion",
+      "headline": "Users could not see what an extra payment saves.",
       "impact": [
-        { "value": "$1M", "label": "Projected annual savings" },
-        { "value": "+22%", "label": "Conversion rate increase" }
+        {
+          "value": "$1M",
+          "label": "saved every year (projected)"
+        },
+        {
+          "value": "+22%",
+          "label": "conversion"
+        }
       ],
       "star": {
         "situation": "The old calculator was dense and desktop-first. Users could not see how extra payments changed their loan. Few users continued to make a payment.",
@@ -58,19 +105,38 @@
         "result": "The redesign is projected to save $1M every year and lifted the conversion rate by 22%."
       },
       "images": [
-        { "label": "Old version — desktop", "variant": "old", "src": "" },
-        { "label": "New version — desktop & mobile", "variant": "new", "src": "" },
-        { "label": "New version — results & chart", "variant": "new", "src": "" }
+        {
+          "label": "Old version — desktop",
+          "variant": "old",
+          "src": ""
+        },
+        {
+          "label": "New version — desktop & mobile",
+          "variant": "new",
+          "src": ""
+        },
+        {
+          "label": "New version — results & chart",
+          "variant": "new",
+          "src": ""
+        }
       ]
     },
     {
       "id": "apply",
       "name": "Apply",
       "tagline": "Apply for a home loan with confidence.",
-      "headline": "+16% mortgage application submissions",
+      "headline": "Users left the application before they started.",
       "impact": [
-        { "value": "1M+", "label": "Unique visitors per year", "draft": true },
-        { "value": "+16%", "label": "Application submissions" }
+        {
+          "value": "+16%",
+          "label": "application submissions"
+        },
+        {
+          "value": "1M+",
+          "label": "visitors a year",
+          "draft": true
+        }
       ],
       "star": {
         "situation": "The application entry point was text-heavy. Users did not know what to prepare or how long it would take. Many left before they started.",
@@ -85,19 +151,29 @@
         "result": "The new entry point serves 1M+ visitors a year and increased application submissions by 16%."
       },
       "images": [
-        { "label": "Old version — desktop", "variant": "old", "src": "" },
-        { "label": "New version — desktop", "variant": "new", "src": "" },
-        { "label": "New version — mobile flow", "variant": "new", "src": "" }
+        {
+          "label": "Old version — desktop",
+          "variant": "old",
+          "src": ""
+        },
+        {
+          "label": "New version — desktop",
+          "variant": "new",
+          "src": ""
+        },
+        {
+          "label": "New version — mobile flow",
+          "variant": "new",
+          "src": ""
+        }
       ]
     },
     {
       "id": "equity-trends",
       "name": "Equity Summary & Neighborhood Trends",
       "tagline": "Help owners understand their equity, home value and local market.",
-      "headline": "Turned static data into a mobile-first insight hub",
-      "impact": [
-        { "value": "TBD", "label": "Impact metric to confirm", "draft": true }
-      ],
+      "headline": "Equity data existed, but nobody came back to read it.",
+      "impact": [],
       "star": {
         "situation": "Equity and market data were split across separate, desktop-style screens. Users rarely came back to check them.",
         "task": "Give owners one clear view of their equity and local trends, so they return and engage.",
@@ -107,21 +183,59 @@
           "Applied consistent cards and charts from the design system.",
           "Tested comprehension of financial terms and simplified the labels."
         ],
-        "result": "DRAFT — add the verified engagement or retention metric here."
+        "result": "Outcome metric to be confirmed.",
+        "resultDraft": true
       },
       "images": [
-        { "label": "Equity Summary — old version", "variant": "old", "src": "" },
-        { "label": "Equity Summary — new version", "variant": "new", "src": "" },
-        { "label": "Neighborhood Trends — old version", "variant": "old", "src": "" }
+        {
+          "label": "Equity Summary — old version",
+          "variant": "old",
+          "src": ""
+        },
+        {
+          "label": "Equity Summary — new version",
+          "variant": "new",
+          "src": ""
+        },
+        {
+          "label": "Neighborhood Trends — old version",
+          "variant": "old",
+          "src": ""
+        }
       ]
     }
   ],
   "testimonials": [
-    { "quote": "Harish can execute a complex project efficiently and create an easy-to-use user experience.", "role": "Design Manager", "featured": true, "draft": true },
-    { "quote": "Your eye for detail and your application of psychological principles in your designs was stunning.", "role": "Product Owner", "draft": true },
-    { "quote": "Understands product requirements and technical limits, grasps complex concepts and leads discussions on new possibilities.", "role": "Design Manager", "draft": true },
-    { "quote": "I admire your passion for doing the right thing for our customers.", "role": "Head of Design", "draft": true },
-    { "quote": "Harish is intentional and effective about his work and gets a lot done fast.", "role": "Content Peer", "draft": true },
-    { "quote": "Thank you for being an incredible colleague and a source of inspiration to the team.", "role": "Design Peer", "draft": true }
+    {
+      "quote": "Harish can execute a complex project efficiently and create an easy-to-use user experience.",
+      "role": "Design Manager",
+      "featured": true,
+      "draft": true
+    },
+    {
+      "quote": "Your eye for detail and your application of psychological principles in your designs was stunning.",
+      "role": "Product Owner",
+      "draft": true
+    },
+    {
+      "quote": "Understands product requirements and technical limits, grasps complex concepts and leads discussions on new possibilities.",
+      "role": "Design Manager",
+      "draft": true
+    },
+    {
+      "quote": "I admire your passion for doing the right thing for our customers.",
+      "role": "Head of Design",
+      "draft": true
+    },
+    {
+      "quote": "Harish is intentional and effective about his work and gets a lot done fast.",
+      "role": "Content Peer",
+      "draft": true
+    },
+    {
+      "quote": "Thank you for being an incredible colleague and a source of inspiration to the team.",
+      "role": "Design Peer",
+      "draft": true
+    }
   ]
 }

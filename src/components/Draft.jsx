@@ -1,3 +1,3 @@
 export default function Draft() {
-  return <span className="draft" title="Placeholder copy — verify before external use">Draft</span>;
+  return <sup className="dagger" title="Draft copy — verify before external use" aria-label="draft">†</sup>;
 }

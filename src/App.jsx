@@ -10,24 +10,18 @@ export default function App() {
   return (
     <>
       <a className="skip" href="#main">Skip to content</a>
-      <Nav projects={projects} name={meta.designer} />
+      <Nav projects={projects} meta={meta} />
       <main id="main">
         <Hero hero={hero} />
         <Context context={context} process={process} />
-        <section id="work" className="section" aria-labelledby="work-h">
-          <div className="wrap">
-            <p className="eyebrow">Project highlights</p>
-            <h2 id="work-h">Three journeys. Measurable results.</h2>
-          </div>
-          {projects.map((p, i) => <CaseStudy key={p.id} project={p} index={i + 1} />)}
+        <section id="work" aria-label="Case studies">
+          {projects.map((p, i) => <CaseStudy key={p.id} project={p} index={i + 1} total={projects.length} />)}
         </section>
         <Testimonials items={testimonials} />
       </main>
-      <footer className="footer">
-        <div className="wrap">
-          <p>© {new Date().getFullYear()} {meta.designer} · {meta.role}</p>
-          <p className="muted small">{meta.draftNote}</p>
-        </div>
+      <footer className="footer wrap">
+        <span>{meta.designer} — {meta.role}</span>
+        <span className="note">† Draft copy. Verify before external use.</span>
       </footer>
     </>
   );
