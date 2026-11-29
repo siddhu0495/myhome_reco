@@ -1,22 +1,22 @@
 {
   "meta": {
     "designer": "Harish",
-    "role": "Senior UX Designer",
+    "role": "Senior Product Designer",
     "product": "MyHome",
     "company": "Chase",
     "draftNote": "Items marked DRAFT are placeholder copy. Replace them with verified text before external use."
   },
   "hero": {
-    "eyebrow": "Case study · Mortgage & home ownership",
-    "title": "I redesigned MyHome to make home ownership simple, fast and stress-free.",
-    "summary": "MyHome is a digital platform for affordable mortgages and easy payments. I led the UX for three key journeys. The result: $1M in projected annual savings and double-digit conversion growth.",
+    "eyebrow": "Chase MyHome",
+    "title": "Making a mortgage feel less like paperwork.",
+    "summary": "Chase is moving from a bank website to a FinTech-grade product. I led UX on three MyHome journeys: seeing savings, applying for a loan and tracking home equity. Each one was measured against a business goal.",
     "metrics": [
       {
         "id": "savings",
         "value": 1,
         "prefix": "$",
         "suffix": "M",
-        "label": "Projected annual savings",
+        "label": "saved every year",
         "source": "Savings Calculator"
       },
       {
@@ -24,7 +24,7 @@
         "value": 22,
         "prefix": "+",
         "suffix": "%",
-        "label": "Increase in conversion rate",
+        "label": "conversion on the calculator",
         "source": "Savings Calculator"
       },
       {
@@ -32,7 +32,7 @@
         "value": 16,
         "prefix": "+",
         "suffix": "%",
-        "label": "Increase in mortgage applications",
+        "label": "more loan applications",
         "source": "Apply"
       },
       {
@@ -40,7 +40,7 @@
         "value": 1,
         "prefix": "",
         "suffix": "M+",
-        "label": "Unique visitors per year",
+        "label": "unique visitors a year",
         "source": "Apply",
         "draft": true
       }
@@ -80,15 +80,15 @@
       "id": "savings-calculator",
       "name": "Savings Calculator",
       "tagline": "Show homeowners what they save with additional payments.",
-      "headline": "$1M projected annual savings and +22% conversion",
+      "headline": "Users could not see what an extra payment saves.",
       "impact": [
         {
           "value": "$1M",
-          "label": "Projected annual savings"
+          "label": "saved every year (projected)"
         },
         {
           "value": "+22%",
-          "label": "Conversion rate increase"
+          "label": "conversion"
         }
       ],
       "star": {
@@ -126,16 +126,16 @@
       "id": "apply",
       "name": "Apply",
       "tagline": "Apply for a home loan with confidence.",
-      "headline": "+16% mortgage application submissions",
+      "headline": "Users left the application before they started.",
       "impact": [
         {
-          "value": "1M+",
-          "label": "Unique visitors per year",
-          "draft": true
+          "value": "+16%",
+          "label": "application submissions"
         },
         {
-          "value": "+16%",
-          "label": "Application submissions"
+          "value": "1M+",
+          "label": "visitors a year",
+          "draft": true
         }
       ],
       "star": {
@@ -172,14 +172,8 @@
       "id": "equity-trends",
       "name": "Equity Summary & Neighborhood Trends",
       "tagline": "Help owners understand their equity, home value and local market.",
-      "headline": "Turned static data into a mobile-first insight hub",
-      "impact": [
-        {
-          "value": "TBD",
-          "label": "Impact metric to confirm",
-          "draft": true
-        }
-      ],
+      "headline": "Equity data existed, but nobody came back to read it.",
+      "impact": [],
       "star": {
         "situation": "Equity and market data were split across separate, desktop-style screens. Users rarely came back to check them.",
         "task": "Give owners one clear view of their equity and local trends, so they return and engage.",
@@ -189,7 +183,8 @@
           "Applied consistent cards and charts from the design system.",
           "Tested comprehension of financial terms and simplified the labels."
         ],
-        "result": "DRAFT — add the verified engagement or retention metric here."
+        "result": "Outcome metric to be confirmed.",
+        "resultDraft": true
       },
       "images": [
         {
