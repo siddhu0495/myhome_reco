@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "designer": "Harish",
+    "role": "Senior UX Designer",
+    "product": "MyHome",
+    "company": "Chase",
+    "draftNote": "Items marked DRAFT are placeholder copy. Replace them with verified text before external use."
+  },
+  "hero": {
+    "eyebrow": "Case study · Mortgage & home ownership",
+    "title": "I redesigned MyHome to make home ownership simple, fast and stress-free.",
+    "summary": "MyHome is a digital platform for affordable mortgages and easy payments. I led the UX for three key journeys. The result: $1M in projected annual savings and double-digit conversion growth.",
+    "metrics": [
+      { "id": "savings", "value": 1, "prefix": "$", "suffix": "M", "label": "Projected annual savings", "source": "Savings Calculator" },
+      { "id": "conversion", "value": 22, "prefix": "+", "suffix": "%", "label": "Increase in conversion rate", "source": "Savings Calculator" },
+      { "id": "applications", "value": 16, "prefix": "+", "suffix": "%", "label": "Increase in mortgage applications", "source": "Apply" },
+      { "id": "visitors", "value": 1, "prefix": "", "suffix": "M+", "label": "Unique visitors per year", "source": "Apply", "draft": true }
+    ]
+  },
+  "context": {
+    "situation": "Chase is moving from FinServices to FinTech. Digital-first competitors set a higher bar for user experience.",
+    "goal": "Close the experience gap and create a competitive edge with a world-class mortgage journey.",
+    "role": [
+      "Found customer-experience gaps and user pain points through research.",
+      "Ran stakeholder workshops to align on the problem.",
+      "Applied product psychology and design principles to mock-ups and prototypes, then validated them in tests.",
+      "Delivered WCAG 2.1 compliant, responsive designs for 5 form factors.",
+      "Partnered with engineering and product for a successful hand-off and build."
+    ]
+  },
+  "process": [
+    { "step": "Discover", "text": "Explore the problem space and find the users' real pain points." },
+    { "step": "Define", "text": "Make design decisions from shared principles. Align the team." },
+    { "step": "Design & Test", "text": "Explore many solutions. Test concepts. Find refinement opportunities." },
+    { "step": "Deliver", "text": "Polish prototypes for hand-off. Support engineering and QA to launch." }
+  ],
+  "projects": [
+    {
+      "id": "savings-calculator",
+      "name": "Savings Calculator",
+      "tagline": "Show homeowners what they save with additional payments.",
+      "headline": "$1M projected annual savings and +22% conversion",
+      "impact": [
+        { "value": "$1M", "label": "Projected annual savings" },
+        { "value": "+22%", "label": "Conversion rate increase" }
+      ],
+      "star": {
+        "situation": "The old calculator was dense and desktop-first. Users could not see how extra payments changed their loan. Few users continued to make a payment.",
+        "task": "Make the savings from extra payments clear in seconds, on every device, and lead users to act.",
+        "action": [
+          "Interviewed homeowners and mapped the drop-off points in the old flow.",
+          "Ran workshops with product and engineering to agree on one primary goal: 'see savings, then act'.",
+          "Used anchoring and instant feedback: savings update live as users change the amount.",
+          "Added a clear chart and a single primary call to action.",
+          "Tested prototypes with users and refined labels and layout.",
+          "Delivered WCAG 2.1 AA designs for 5 form factors."
+        ],
+        "result": "The redesign is projected to save $1M every year and lifted the conversion rate by 22%."
+      },
+      "images": [
+        { "label": "Old version — desktop", "variant": "old", "src": "" },
+        { "label": "New version — desktop & mobile", "variant": "new", "src": "" },
+        { "label": "New version — results & chart", "variant": "new", "src": "" }
+      ]
+    },
+    {
+      "id": "apply",
+      "name": "Apply",
+      "tagline": "Apply for a home loan with confidence.",
+      "headline": "+16% mortgage application submissions",
+      "impact": [
+        { "value": "1M+", "label": "Unique visitors per year", "draft": true },
+        { "value": "+16%", "label": "Application submissions" }
+      ],
+      "star": {
+        "situation": "The application entry point was text-heavy. Users did not know what to prepare or how long it would take. Many left before they started.",
+        "task": "Increase completed applications. Make the first step feel easy and set clear expectations.",
+        "action": [
+          "Audited the funnel and found where users hesitated.",
+          "Reduced the first screen to one clear choice and one primary action.",
+          "Added a short checklist of what users need before they start.",
+          "Showed progress and time to complete to reduce anxiety.",
+          "Validated the flow with users on desktop and mobile."
+        ],
+        "result": "The new entry point serves 1M+ visitors a year and increased application submissions by 16%."
+      },
+      "images": [
+        { "label": "Old version — desktop", "variant": "old", "src": "" },
+        { "label": "New version — desktop", "variant": "new", "src": "" },
+        { "label": "New version — mobile flow", "variant": "new", "src": "" }
+      ]
+    },
+    {
+      "id": "equity-trends",
+      "name": "Equity Summary & Neighborhood Trends",
+      "tagline": "Help owners understand their equity, home value and local market.",
+      "headline": "Turned static data into a mobile-first insight hub",
+      "impact": [
+        { "value": "TBD", "label": "Impact metric to confirm", "draft": true }
+      ],
+      "star": {
+        "situation": "Equity and market data were split across separate, desktop-style screens. Users rarely came back to check them.",
+        "task": "Give owners one clear view of their equity and local trends, so they return and engage.",
+        "action": [
+          "Merged equity, home value and market trends into one mobile-first summary.",
+          "Used progressive disclosure: key number first, detail on demand.",
+          "Applied consistent cards and charts from the design system.",
+          "Tested comprehension of financial terms and simplified the labels."
+        ],
+        "result": "DRAFT — add the verified engagement or retention metric here."
+      },
+      "images": [
+        { "label": "Equity Summary — old version", "variant": "old", "src": "" },
+        { "label": "Equity Summary — new version", "variant": "new", "src": "" },
+        { "label": "Neighborhood Trends — old version", "variant": "old", "src": "" }
+      ]
+    }
+  ],
+  "testimonials": [
+    { "quote": "Harish can execute a complex project efficiently and create an easy-to-use user experience.", "role": "Design Manager", "featured": true, "draft": true },
+    { "quote": "Your eye for detail and your application of psychological principles in your designs was stunning.", "role": "Product Owner", "draft": true },
+    { "quote": "Understands product requirements and technical limits, grasps complex concepts and leads discussions on new possibilities.", "role": "Design Manager", "draft": true },
+    { "quote": "I admire your passion for doing the right thing for our customers.", "role": "Head of Design", "draft": true },
+    { "quote": "Harish is intentional and effective about his work and gets a lot done fast.", "role": "Content Peer", "draft": true },
+    { "quote": "Thank you for being an incredible colleague and a source of inspiration to the team.", "role": "Design Peer", "draft": true }
+  ]
+}
